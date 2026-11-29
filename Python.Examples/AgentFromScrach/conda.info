@@ -1,0 +1,2 @@
+conda create -n agent_from_scrach python=3.15 -y
+conda activate agent_from_scrach
